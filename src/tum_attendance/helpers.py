@@ -19,9 +19,6 @@ def username_password_get():
         keyring.set_password("system", "tumusername", tumusername)
         keyring.set_password("system", "tumpassword", tumpassword)
 
-    print(keyring.get_password("system", "tumusername"))
-    print(keyring.get_password("system", "tumpassword"))
-
 
 def read_cookie(cookie_file_path):
     """
