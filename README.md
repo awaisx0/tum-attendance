@@ -5,7 +5,24 @@ I built this little tool so that I can see my attendance directly from my termin
 
 
 ### Usage:
-
+```terminal
+ Usage: main.py [OPTIONS] {view}                                                                                      
+                                                                                                                      
+ `view` could be:                                                                                                     
+                                                                                                                      
+ "attendance" - renders attendance table                                                                              
+                                                                                                                      
+ "semester" - renders semester table                                                                                  
+                                                                                                                      
+ "fees" - renders fee table                                                                                           
+                                                                                                                      
+╭─ Arguments ────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ *    view      <str>  The view to render | 'attendance' | 'semester' | 'fees' [required]                           │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Options ──────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ --help        <bool>  Show this message and exit.                                                                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+```
 
 ### Description:
 In this project I built a cli tool which can log into my university portal, scrape pages from there, parse them and render stuff I want to the terminal.
