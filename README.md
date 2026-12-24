@@ -1,5 +1,8 @@
 # TUMATTENDANCE - A cli tool to fetch attendance and stuff from my university portal
 
+
+Video demo: https://youtu.be/HxrNbgGWdlM
+
 ### Problem it solves:
 I built this little tool so that I can see my attendance directly from my terminal whenever I want. I don't need to go to university portal in a browser, enter my credentials each time and then wait for the page to load. I can now easily access it from my terminal without inputting my credentials. 
 
