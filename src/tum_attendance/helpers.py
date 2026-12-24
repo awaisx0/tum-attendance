@@ -87,8 +87,8 @@ def get_attendance_table(soup: BeautifulSoup):
     attendance_table.add_column("Subject")
     attendance_table.add_column("Teacher")
     attendance_table.add_column("Lectures Delivered")
-    attendance_table.add_column("Attendance %")
     attendance_table.add_column("Lectures Attended")
+    attendance_table.add_column("Attendance %")
 
     for tr in table_tag.find_all("tr")[1:]:
         tds = [td.string for td in tr.find_all("td")]
