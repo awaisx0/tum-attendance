@@ -109,14 +109,19 @@ def get_semester_table(soup: BeautifulSoup):
         .table
     )
 
-    semester_table = Table(title="Semester # 1 (Fall 2026)")
+    semester_table = Table(title="Semester # 1 (Fall 2026)", highlight=True)
     semester_table.add_column("#")
     semester_table.add_column("Subject")
     semester_table.add_column("Credit hours(Theory)")
     semester_table.add_column("Credit hours(Practical)")
 
     for tr in table_tag.find_all("tr")[2:]:
-        tds = [td.string for td in tr.find_all("td")[:4]]
+        tds = []
+        for td in tr.find_all("td")[:4]:
+            if td.string == None:
+                tds.append("\n".join([s for s in td.strings]))
+            else:
+                tds.append(td.string)
         semester_table.add_row(*tds)
 
     return semester_table
@@ -129,7 +134,7 @@ def get_fee_table(soup: BeautifulSoup):
     """
     table_tag = soup.find("div", class_="table").table
 
-    fee_table = Table(title="Regular fee")
+    fee_table = Table(title="Regular fee", highlight=True)
 
     # add columns first from first row of table
     for td in table_tag.find("tr"):
